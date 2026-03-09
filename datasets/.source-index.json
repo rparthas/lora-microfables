@@ -1,0 +1,162 @@
+[
+  {
+    "name": "dialogue_only_stories_dataset.jsonl",
+    "path": "datasets/dialogue_only_stories_dataset.jsonl",
+    "sha": "9887e208fa109f31a4b03888dc92e0499ddecc97",
+    "size": 24318,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/dialogue_only_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/dialogue_only_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/9887e208fa109f31a4b03888dc92e0499ddecc97",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/dialogue_only_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/dialogue_only_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/9887e208fa109f31a4b03888dc92e0499ddecc97",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/dialogue_only_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "haiku_stories_dataset.jsonl",
+    "path": "datasets/haiku_stories_dataset.jsonl",
+    "sha": "43cfadd71c506c28ea403e7bc24cd48024779ab3",
+    "size": 15681,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/haiku_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/haiku_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/43cfadd71c506c28ea403e7bc24cd48024779ab3",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/haiku_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/haiku_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/43cfadd71c506c28ea403e7bc24cd48024779ab3",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/haiku_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "horror_stories_dataset.jsonl",
+    "path": "datasets/horror_stories_dataset.jsonl",
+    "sha": "38aa7a4f4047d2c9151983997dcb6d26aa979189",
+    "size": 30774,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/horror_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/horror_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/38aa7a4f4047d2c9151983997dcb6d26aa979189",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/horror_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/horror_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/38aa7a4f4047d2c9151983997dcb6d26aa979189",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/horror_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "letter_diary_stories_dataset.jsonl",
+    "path": "datasets/letter_diary_stories_dataset.jsonl",
+    "sha": "f5c5c400fb88af6d86e68be267691d097c04b83a",
+    "size": 34377,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/letter_diary_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/letter_diary_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/f5c5c400fb88af6d86e68be267691d097c04b83a",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/letter_diary_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/letter_diary_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/f5c5c400fb88af6d86e68be267691d097c04b83a",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/letter_diary_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "moral_stories_dataset.jsonl",
+    "path": "datasets/moral_stories_dataset.jsonl",
+    "sha": "c9cb22ddde5a6ffcffb011c321fbacb941c1131a",
+    "size": 32428,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/moral_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/moral_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/c9cb22ddde5a6ffcffb011c321fbacb941c1131a",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/moral_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/moral_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/c9cb22ddde5a6ffcffb011c321fbacb941c1131a",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/moral_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "mystery_stories_dataset.jsonl",
+    "path": "datasets/mystery_stories_dataset.jsonl",
+    "sha": "f62c4faa3cef87800923159c0d50926465d28d65",
+    "size": 31729,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/mystery_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/mystery_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/f62c4faa3cef87800923159c0d50926465d28d65",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/mystery_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/mystery_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/f62c4faa3cef87800923159c0d50926465d28d65",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/mystery_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "news_report_stories_dataset.jsonl",
+    "path": "datasets/news_report_stories_dataset.jsonl",
+    "sha": "49f67c89f269a55eba10d05cb416de0671be0441",
+    "size": 31932,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/news_report_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/news_report_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/49f67c89f269a55eba10d05cb416de0671be0441",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/news_report_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/news_report_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/49f67c89f269a55eba10d05cb416de0671be0441",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/news_report_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "romance_vignettes_stories_dataset.jsonl",
+    "path": "datasets/romance_vignettes_stories_dataset.jsonl",
+    "sha": "e077dd9234c33fd58fe7b93c7d95aa1fc601bd38",
+    "size": 31182,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/romance_vignettes_stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/romance_vignettes_stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/e077dd9234c33fd58fe7b93c7d95aa1fc601bd38",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/romance_vignettes_stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/romance_vignettes_stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/e077dd9234c33fd58fe7b93c7d95aa1fc601bd38",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/romance_vignettes_stories_dataset.jsonl"
+    }
+  },
+  {
+    "name": "sci_fi_flash_fiction_dataset.jsonl",
+    "path": "datasets/sci_fi_flash_fiction_dataset.jsonl",
+    "sha": "fbce4ebde489e3ddd4b153187c7d9f602bd0fde0",
+    "size": 34802,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/sci_fi_flash_fiction_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/sci_fi_flash_fiction_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/fbce4ebde489e3ddd4b153187c7d9f602bd0fde0",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/sci_fi_flash_fiction_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/sci_fi_flash_fiction_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/fbce4ebde489e3ddd4b153187c7d9f602bd0fde0",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/sci_fi_flash_fiction_dataset.jsonl"
+    }
+  },
+  {
+    "name": "stories_dataset.jsonl",
+    "path": "datasets/stories_dataset.jsonl",
+    "sha": "4ac5c5b5ca45d8cf5672f1c9c891468a2588f99d",
+    "size": 33854,
+    "url": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/stories_dataset.jsonl?ref=main",
+    "html_url": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/stories_dataset.jsonl",
+    "git_url": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/4ac5c5b5ca45d8cf5672f1c9c891468a2588f99d",
+    "download_url": "https://raw.githubusercontent.com/mayurmadnani/MicroFables/main/datasets/stories_dataset.jsonl",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mayurmadnani/MicroFables/contents/datasets/stories_dataset.jsonl?ref=main",
+      "git": "https://api.github.com/repos/mayurmadnani/MicroFables/git/blobs/4ac5c5b5ca45d8cf5672f1c9c891468a2588f99d",
+      "html": "https://github.com/mayurmadnani/MicroFables/blob/main/datasets/stories_dataset.jsonl"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[project]
+name = "lora-learnings"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rajagopal", email = "rajagopal.sarathi@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "datasets>=4.3.0",
+    "hf-transfer>=0.1.9",
+    "huggingface-hub>=0.36.2",
+    "peft>=0.18.0",
+    "protobuf>=7.34.0",
+    "sentencepiece>=0.2.1",
+    "torch>=2.10.0",
+    "transformers==4.55.4",
+]

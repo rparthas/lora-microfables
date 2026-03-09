@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.uv-cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+outputs/
+*.gguf
+*-base/
+*-microfables/
+*-microfables-gguf/
+*-microfables-merged/
